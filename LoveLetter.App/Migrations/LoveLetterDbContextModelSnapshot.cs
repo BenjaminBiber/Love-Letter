@@ -151,6 +151,39 @@ namespace LoveLetter.App.Migrations
                     b.ToTable("GalleryPhotos");
                 });
 
+            modelBuilder.Entity("LoveLetter.App.Data.TravelCountry", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("TEXT");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("CountryCode")
+                        .IsRequired()
+                        .HasMaxLength(3)
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("CountryName")
+                        .IsRequired()
+                        .HasMaxLength(120)
+                        .HasColumnType("TEXT");
+
+                    b.Property<bool>("IsVisited")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<DateTime?>("VisitedAt")
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CountryCode")
+                        .IsUnique();
+
+                    b.ToTable("TravelCountries");
+                });
+
             modelBuilder.Entity("LoveLetter.App.Data.BucketListMedia", b =>
                 {
                     b.HasOne("LoveLetter.App.Data.BucketListEntry", "Entry")
