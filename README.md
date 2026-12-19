@@ -1,4 +1,9 @@
+<p align="center">
+  <img src="LoveLetter.App/wwwroot/images/favicon.svg" alt="Love-Letter-Logo" width="96">
+</p>
+
 # Love-Letter
+
 Persoenliche Love-Letter-Website auf .NET 9 / Blazor Server. Sie bringt ein Quiz-Gate, Hero mit eigenem Bild, Liebesbrief-Reveal, Galerie, Bucket List und einen Songs-Bereich. Alle Inhalte lassen sich ueber Umgebungsvariablen oder die Config-Seite im Browser anpassen.
 
 ## Features
@@ -68,3 +73,7 @@ volumes:
   loveletter-uploads:
 ```
 Starte mit `docker compose up -d`. `loveletter-data` enthaelt die SQLite-DB, `loveletter-uploads` speichert Hero-Bilder, Galerie-Uploads und Bucket-Medien.
+
+## Lizenz
+
+MIT – siehe [LICENSE](LICENSE).
